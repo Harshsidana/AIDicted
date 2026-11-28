@@ -1,7 +1,16 @@
 {
-  "fetchedAt": "2026-11-28T11:34:41.076Z",
+  "fetchedAt": "2026-11-28T19:52:21.703Z",
   "count": 45,
   "articles": [
+    {
+      "id": "t7btpl",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate. And: Move this slider to make background…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "publishedAt": "2026-11-28T18:54:58.000Z"
+    },
     {
       "id": "4krjbg",
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -208,15 +217,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
       "publishedAt": "2026-11-24T17:44:53.000Z"
-    },
-    {
-      "id": "lnz8ot",
-      "title": "Tidal will start banning AI-generated music next month",
-      "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months after Tidal began labeling and demonetizing tracks identified as 100 percent AI-generated. In a post on X, Andersen says Tidal needed to take a more \"drastic\" measure, as AI music made up 43 percent of the tracks…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25319678/STK301_Tidal_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "publishedAt": "2026-11-24T17:17:09.000Z"
     },
     {
       "id": "hpsgz2",
