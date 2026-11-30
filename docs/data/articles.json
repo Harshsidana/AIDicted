@@ -1,7 +1,34 @@
 {
-  "fetchedAt": "2026-11-29T18:09:15.629Z",
+  "fetchedAt": "2026-11-30T09:42:36.403Z",
   "count": 45,
   "articles": [
+    {
+      "id": "2r5hvn",
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "imageUrl": "https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/master/pass/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "publishedAt": "2026-11-30T08:00:00.000Z"
+    },
+    {
+      "id": "oh1nkv",
+      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+      "imageUrl": "https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/master/pass/business_alcoholics_anonymous_ai.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "publishedAt": "2026-11-30T07:00:00.000Z"
+    },
+    {
+      "id": "nopgpr",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "publishedAt": "2026-11-29T21:43:48.000Z"
+    },
     {
       "id": "t7btpl",
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
@@ -201,15 +228,6 @@
       "publishedAt": "2026-11-24T20:02:03.000Z"
     },
     {
-      "id": "542b43",
-      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it feel more like slop than the sort of polished film you'd expect from the director of sleek productions like Fight Club and The Social Network. Following…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2.jpg?quality=90&#038;strip=all&#038;crop=20.001873779297,0,79.998126220703,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "publishedAt": "2026-11-24T18:15:00.000Z"
-    },
-    {
       "id": "eoktg5",
       "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
       "summary": "The Nvidia CEO opened up about his personal life, defended his reinstatement, and acknowledged that his intense management style had hurt his staff.",
@@ -271,24 +289,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
       "publishedAt": "2026-11-24T10:15:00.000Z"
-    },
-    {
-      "id": "a2epf8",
-      "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
-      "summary": "Jensen Huang comes back, numbers go up. Maybe the reason behind the CEO’s return is just that simple?",
-      "imageUrl": "https://media.wired.com/photos/6b0467fb5f8e6c0d7b84afc9/master/pass/Business_Nvidia%20Is%20Worth%20$1%20Trillion%20More%20Than%20It%20Was%20Yesterday.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
-      "publishedAt": "2026-11-23T17:52:56.000Z"
-    },
-    {
-      "id": "rxlyqu",
-      "title": "Jensen Huang Is Back as Nvidia CEO",
-      "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
-      "imageUrl": "https://media.wired.com/photos/6b04495d307e146147156b9d/master/pass/GettyImages-2266718431.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
-      "publishedAt": "2026-11-23T14:27:35.000Z"
     },
     {
       "id": "i4466q",
