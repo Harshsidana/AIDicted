@@ -1,10 +1,55 @@
 {
-  "fetchedAt": "2026-11-30T23:15:39.362Z",
+  "fetchedAt": "2026-12-01T12:04:16.263Z",
   "count": 45,
   "articles": [
     {
-      "id": "sb9uvi",
-      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "id": "qep6at",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure the June 2027 Next Fest edition goes smoothly. Steam's weeklong Next Fest events are a popular showcase for indie developers which provide hundreds of playable…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "publishedAt": "2026-12-01T11:48:41.000Z"
+    },
+    {
+      "id": "ra454k",
+      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+      "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+      "imageUrl": "https://media.wired.com/photos/6b00c5fa35cb0e2956884521/master/pass/Michelle-Hunter-BR2099-4.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+      "publishedAt": "2026-12-01T11:00:00.000Z"
+    },
+    {
+      "id": "fy7w71",
+      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+      "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+      "imageUrl": "https://media.wired.com/photos/6b00a81e4b64152328996629/master/pass/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+      "publishedAt": "2026-12-01T11:00:00.000Z"
+    },
+    {
+      "id": "nz9d3l",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will come as something of a relief to those who…",
+      "imageUrl": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "publishedAt": "2026-12-01T10:25:16.000Z"
+    },
+    {
+      "id": "tts3qs",
+      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "summary": "\"We made our accounting folks extremely ecstatic.\"",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "publishedAt": "2026-11-30T23:29:26.000Z"
+    },
+    {
+      "id": "1kh2cn",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
       "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that…",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "source": "The Verge",
@@ -165,15 +210,6 @@
       "publishedAt": "2026-11-28T18:54:58.000Z"
     },
     {
-      "id": "4krjbg",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "summary": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "publishedAt": "2026-11-27T14:00:00.000Z"
-    },
-    {
       "id": "risbd8",
       "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
@@ -228,15 +264,6 @@
       "publishedAt": "2026-11-26T10:51:27.000Z"
     },
     {
-      "id": "ivo8jr",
-      "title": "The next generation of bionic hands is here—and they can feel",
-      "summary": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects…",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-      "publishedAt": "2026-11-26T09:59:00.000Z"
-    },
-    {
       "id": "w4u8zg",
       "title": "Backblaze explains why it's sharing customer information with advertisers",
       "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
@@ -273,15 +300,6 @@
       "publishedAt": "2026-11-24T17:44:53.000Z"
     },
     {
-      "id": "hpsgz2",
-      "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-      "summary": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
-      "imageUrl": "https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/master/pass/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
-      "publishedAt": "2026-11-24T16:00:00.000Z"
-    },
-    {
       "id": "eymbqp",
       "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
       "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
@@ -289,15 +307,6 @@
       "source": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
       "publishedAt": "2026-11-24T12:30:05.000Z"
-    },
-    {
-      "id": "eo8w75",
-      "title": "Don’t Bring Up AI if You Want to Enjoy Your Thanksgiving",
-      "summary": "Young people anxious about their futures say they’re increasingly frustrated with their pro-AI parents. They’re worried it’s going to make holiday gatherings very tense.",
-      "imageUrl": "https://media.wired.com/photos/6b04ca840ad1d7b44d47c2ed/master/pass/Dont-Bring-Up-AI-if-You-Want-to-Enjoy-Thanksgiving-Business.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving/",
-      "publishedAt": "2026-11-24T10:45:00.000Z"
     },
     {
       "id": "i4466q",
@@ -397,15 +406,6 @@
       "source": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
       "publishedAt": "2026-11-05T23:09:36.000Z"
-    },
-    {
-      "id": "aenth2",
-      "title": "Hackers exploited iOS and Android flaws to infect phones",
-      "summary": "Researchers say group may have been Kremlin-sponsored in search of diplomatic targets.",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/05/malware-1000x648.jpg",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
-      "publishedAt": "2026-11-04T22:26:49.000Z"
     }
   ]
 }
