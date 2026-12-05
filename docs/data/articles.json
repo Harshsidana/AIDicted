@@ -1,7 +1,25 @@
 {
-  "fetchedAt": "2026-12-05T08:55:31.748Z",
+  "fetchedAt": "2026-12-05T17:52:33.995Z",
   "count": 45,
   "articles": [
+    {
+      "id": "qq857u",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "publishedAt": "2026-12-05T15:00:00.000Z"
+    },
+    {
+      "id": "7ln5en",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "imageUrl": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "publishedAt": "2026-12-05T13:00:00.000Z"
+    },
     {
       "id": "92rnu6",
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -147,15 +165,6 @@
       "publishedAt": "2026-12-03T17:30:05.000Z"
     },
     {
-      "id": "aao18t",
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is \"far along in the process of removing\" most unapproved chatbot toys that are targeted at children from its website. The US PIRG Education Fund is a…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "publishedAt": "2026-12-03T16:24:27.000Z"
-    },
-    {
       "id": "ggpqb1",
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
       "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
@@ -262,15 +271,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
       "publishedAt": "2026-12-02T10:00:00.000Z"
-    },
-    {
-      "id": "at0ij7",
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-      "imageUrl": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-      "publishedAt": "2026-12-01T20:42:45.000Z"
     },
     {
       "id": "zdkhiy",
