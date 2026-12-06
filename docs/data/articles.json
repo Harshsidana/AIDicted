@@ -1,7 +1,25 @@
 {
-  "fetchedAt": "2026-12-06T07:12:42.416Z",
+  "fetchedAt": "2026-12-06T16:31:39.690Z",
   "count": 45,
   "articles": [
+    {
+      "id": "16pxpz",
+      "title": "YouTube is demonetizing AI music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. In a blog post announcing the move, Universal Music Group's Chief Digital Officer…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "publishedAt": "2026-12-06T16:21:15.000Z"
+    },
+    {
+      "id": "3j3mu7",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "imageUrl": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "publishedAt": "2026-12-06T12:00:00.000Z"
+    },
     {
       "id": "1vdad6",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -156,15 +174,6 @@
       "publishedAt": "2026-12-03T19:28:02.000Z"
     },
     {
-      "id": "75yagi",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfort to build games. Here's what's available with Pillowfort today, per Google: Start with a plan, your…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "publishedAt": "2026-12-03T18:00:00.000Z"
-    },
-    {
       "id": "ggpqb1",
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
       "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
@@ -253,15 +262,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
       "publishedAt": "2026-12-02T13:10:00.000Z"
-    },
-    {
-      "id": "pxajsu",
-      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-      "imageUrl": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/master/pass/Local-AI-still.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-      "publishedAt": "2026-12-02T11:00:00.000Z"
     },
     {
       "id": "47whps",
