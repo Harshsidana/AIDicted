@@ -1,7 +1,16 @@
 {
-  "fetchedAt": "2026-12-06T16:31:39.690Z",
-  "count": 45,
+  "fetchedAt": "2026-12-06T23:10:39.519Z",
+  "count": 35,
   "articles": [
+    {
+      "id": "cu4ckz",
+      "title": "Apple could build an App Store for AI agents",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This would let Apple update its model for the AI age without fully abandoning the App Store model that has…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "publishedAt": "2026-12-06T19:11:59.000Z"
+    },
     {
       "id": "16pxpz",
       "title": "YouTube is demonetizing AI music",
@@ -75,15 +84,6 @@
       "publishedAt": "2026-12-04T13:57:34.000Z"
     },
     {
-      "id": "kp6e42",
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
-      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "publishedAt": "2026-12-04T13:10:00.000Z"
-    },
-    {
       "id": "q53ol0",
       "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
       "summary": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something…",
@@ -109,24 +109,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
       "publishedAt": "2026-12-04T10:30:00.000Z"
-    },
-    {
-      "id": "wow6yh",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
-      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "id": "lx6o2b",
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "publishedAt": "2026-12-04T10:00:00.000Z"
     },
     {
       "id": "uj1162",
@@ -156,15 +138,6 @@
       "publishedAt": "2026-12-03T22:13:08.000Z"
     },
     {
-      "id": "gafg9f",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" The company's plans to increase data center capacity through the end of the decade will create as…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "publishedAt": "2026-12-03T20:22:46.000Z"
-    },
-    {
       "id": "r8b939",
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
@@ -181,33 +154,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
       "publishedAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "id": "thgob0",
-      "title": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "id": "vsqk87",
-      "title": "Building for two complementary modes of AI work",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
-      "imageUrl": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "id": "5iqr92",
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…",
-      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "publishedAt": "2026-12-03T13:10:00.000Z"
     },
     {
       "id": "75rig2",
@@ -237,15 +183,6 @@
       "publishedAt": "2026-12-02T19:38:13.000Z"
     },
     {
-      "id": "bex8sm",
-      "title": "How renewables can work together for cheaper power",
-      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…",
-      "imageUrl": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-      "publishedAt": "2026-12-02T17:01:00.000Z"
-    },
-    {
       "id": "uv4zw",
       "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
       "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
@@ -255,24 +192,6 @@
       "publishedAt": "2026-12-02T16:53:30.000Z"
     },
     {
-      "id": "fa8qf2",
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…",
-      "imageUrl": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-      "publishedAt": "2026-12-02T13:10:00.000Z"
-    },
-    {
-      "id": "47whps",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look…",
-      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "publishedAt": "2026-12-02T10:00:00.000Z"
-    },
-    {
       "id": "zdkhiy",
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
@@ -280,15 +199,6 @@
       "source": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "publishedAt": "2026-12-01T19:17:08.000Z"
-    },
-    {
-      "id": "ywyr7h",
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
-      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "publishedAt": "2026-12-01T15:00:00.000Z"
     },
     {
       "id": "ejqgh7",
