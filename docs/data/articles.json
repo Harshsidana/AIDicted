@@ -1,7 +1,25 @@
 {
-  "fetchedAt": "2026-12-05T17:52:33.995Z",
+  "fetchedAt": "2026-12-05T23:56:46.497Z",
   "count": 45,
   "articles": [
+    {
+      "id": "1vdad6",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event. According to reports, most staff only found out who was renting the…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "publishedAt": "2026-12-05T22:46:47.000Z"
+    },
+    {
+      "id": "t5c8v9",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "publishedAt": "2026-12-05T19:49:32.000Z"
+    },
     {
       "id": "qq857u",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -145,24 +163,6 @@
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
       "publishedAt": "2026-12-03T18:00:00.000Z"
-    },
-    {
-      "id": "r5xxwo",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves the spending. This past Black Friday and Cyber Monday period marked the first shopping Super Bowl to flex the power of these AI agents - instead,…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "publishedAt": "2026-12-03T17:42:52.000Z"
-    },
-    {
-      "id": "g3kesb",
-      "title": "LinkedIn still has a ton of AI posts",
-      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on its platform, which it defines as \"low-effort, AI-generated content that may sound polished on the surface but lacks any real unique perspective or substance.\" If you're not…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "publishedAt": "2026-12-03T17:30:05.000Z"
     },
     {
       "id": "ggpqb1",
