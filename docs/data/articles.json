@@ -1,7 +1,79 @@
 {
-  "fetchedAt": "2026-12-08T17:03:27.432Z",
+  "fetchedAt": "2026-12-09T02:52:19.045Z",
   "count": 45,
   "articles": [
+    {
+      "id": "u40sn9",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "publishedAt": "2026-12-08T21:31:00.000Z"
+    },
+    {
+      "id": "95woqc",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "publishedAt": "2026-12-08T19:44:47.000Z"
+    },
+    {
+      "id": "73o6hq",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "publishedAt": "2026-12-08T19:40:46.000Z"
+    },
+    {
+      "id": "jgbp5b",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "publishedAt": "2026-12-08T18:21:20.000Z"
+    },
+    {
+      "id": "6pgida",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "summary": "Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you adjust its output with a prompt or by taking it into Canva's editor yourself. Cora…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "publishedAt": "2026-12-08T18:00:00.000Z"
+    },
+    {
+      "id": "ts28fp",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One big change with Nano Banana 3 is that the new model lets you edit single objects, and you…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "publishedAt": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "id": "bijr53",
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+      "imageUrl": "https://media.wired.com/clips/6b17e36548f713d899154a7e/master/pass/nano-banana__spatial-demo-drag-to-move__16-9%20(1).mp4",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "publishedAt": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "id": "q0ayet",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+      "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "publishedAt": "2026-12-08T17:00:00.000Z"
+    },
     {
       "id": "aypnjo",
       "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
@@ -111,24 +183,6 @@
       "publishedAt": "2026-12-07T11:21:08.000Z"
     },
     {
-      "id": "cu4ckz",
-      "title": "Apple could build an App Store for AI agents",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This would let Apple update its model for the AI age without fully abandoning the App Store model that has…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "publishedAt": "2026-12-06T19:11:59.000Z"
-    },
-    {
-      "id": "16pxpz",
-      "title": "YouTube is demonetizing AI music",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. In a blog post announcing the move, Universal Music Group's Chief Digital Officer…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "publishedAt": "2026-12-06T16:21:15.000Z"
-    },
-    {
       "id": "3j3mu7",
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
       "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
@@ -136,33 +190,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
       "publishedAt": "2026-12-06T12:00:00.000Z"
-    },
-    {
-      "id": "1vdad6",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event. According to reports, most staff only found out who was renting the…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "publishedAt": "2026-12-05T22:46:47.000Z"
-    },
-    {
-      "id": "t5c8v9",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "publishedAt": "2026-12-05T19:49:32.000Z"
-    },
-    {
-      "id": "qq857u",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "publishedAt": "2026-12-05T15:00:00.000Z"
     },
     {
       "id": "7ln5en",
@@ -246,15 +273,6 @@
       "publishedAt": "2026-12-03T14:00:00.000Z"
     },
     {
-      "id": "thgob0",
-      "title": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
       "id": "75rig2",
       "title": "The Jensen Huang Scandal Has Only Gotten Worse",
       "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
@@ -271,15 +289,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
       "publishedAt": "2026-12-03T00:00:00.000Z"
-    },
-    {
-      "id": "ud1wp1",
-      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
-      "imageUrl": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "publishedAt": "2026-12-02T19:38:13.000Z"
     },
     {
       "id": "zdkhiy",
@@ -397,15 +406,6 @@
       "source": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
       "publishedAt": "2026-11-10T21:12:59.000Z"
-    },
-    {
-      "id": "tgkf63",
-      "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
-      "summary": "\"*sshole\" poses a serious threat to Internet security.",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security.jpg",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
-      "publishedAt": "2026-11-09T19:41:34.000Z"
     }
   ]
 }
