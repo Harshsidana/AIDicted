@@ -1,7 +1,133 @@
 {
-  "fetchedAt": "2026-12-10T06:22:50.045Z",
+  "fetchedAt": "2026-12-10T23:22:57.530Z",
   "count": 45,
   "articles": [
+    {
+      "id": "pnfl5p",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "publishedAt": "2026-12-10T21:59:56.000Z"
+    },
+    {
+      "id": "q32alj",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "publishedAt": "2026-12-10T21:28:16.000Z"
+    },
+    {
+      "id": "f27vzh",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "publishedAt": "2026-12-10T21:02:53.000Z"
+    },
+    {
+      "id": "v2bfaz",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "imageUrl": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "publishedAt": "2026-12-10T20:31:32.000Z"
+    },
+    {
+      "id": "cu8qp9",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new Transcribe models: Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "publishedAt": "2026-12-10T19:29:32.000Z"
+    },
+    {
+      "id": "nq7jbj",
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "imageUrl": "https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/master/pass/Neuralese-Isnt-Scary-Business.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "publishedAt": "2026-12-10T18:38:50.000Z"
+    },
+    {
+      "id": "1weg2l",
+      "title": "Cryptography for normies",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking encryption. And it's even harder to understand what the real experts, cryptographers who have spent years, even decades thinking…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "publishedAt": "2026-12-10T17:37:01.000Z"
+    },
+    {
+      "id": "jhun4q",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the company’s employees to override this entire system with a majority vote. All of this was designed to keep Anthropic’s safety mission from being swallowed by profit…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "publishedAt": "2026-12-10T15:00:00.000Z"
+    },
+    {
+      "id": "kovr3u",
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "summary": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top pick, a La Colombe a short walk away, looked great. But as I tried to relay this information to the person I was…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "publishedAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "id": "2xgai8",
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "imageUrl": "https://media.wired.com/photos/6b1a612927400ffbfdb2a675/master/pass/Home%20Screen%20-%20SOURCE%20Reece%20Rogers.png",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "publishedAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "id": "ug7ley",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…",
+      "imageUrl": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "publishedAt": "2026-12-10T13:10:00.000Z"
+    },
+    {
+      "id": "qgdd0p",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be…",
+      "imageUrl": "https://images.unsplash.com/photo-1531746790095-6c10a4031c5f?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "publishedAt": "2026-12-10T11:00:00.000Z"
+    },
+    {
+      "id": "r8zuj7",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what…",
+      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "publishedAt": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "id": "vptq5y",
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "imageUrl": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "publishedAt": "2026-12-10T08:00:00.000Z"
+    },
     {
       "id": "1jxs2n",
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -111,15 +237,6 @@
       "publishedAt": "2026-12-09T13:00:00.000Z"
     },
     {
-      "id": "o105gq",
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "summary": "New York Governor Kathy Hochul. | AFP via Getty Images New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across 42 state agencies - including departments of state, health, labor, transportation, and financial…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "publishedAt": "2026-12-09T12:00:00.000Z"
-    },
-    {
       "id": "i3zhyt",
       "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
       "summary": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
@@ -129,15 +246,6 @@
       "publishedAt": "2026-12-09T11:45:00.000Z"
     },
     {
-      "id": "u40sn9",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "publishedAt": "2026-12-08T21:31:00.000Z"
-    },
-    {
       "id": "95woqc",
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
       "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
@@ -145,42 +253,6 @@
       "source": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
       "publishedAt": "2026-12-08T19:44:47.000Z"
-    },
-    {
-      "id": "73o6hq",
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "publishedAt": "2026-12-08T19:40:46.000Z"
-    },
-    {
-      "id": "jgbp5b",
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "publishedAt": "2026-12-08T18:21:20.000Z"
-    },
-    {
-      "id": "6pgida",
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "summary": "Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you adjust its output with a prompt or by taking it into Canva's editor yourself. Cora…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "publishedAt": "2026-12-08T18:00:00.000Z"
-    },
-    {
-      "id": "ts28fp",
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One big change with Nano Banana 3 is that the new model lets you edit single objects, and you…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "publishedAt": "2026-12-08T17:00:00.000Z"
     },
     {
       "id": "bijr53",
@@ -226,69 +298,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
       "publishedAt": "2026-12-08T09:40:15.000Z"
-    },
-    {
-      "id": "yxl1ss",
-      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-      "imageUrl": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "publishedAt": "2026-12-08T08:53:06.000Z"
-    },
-    {
-      "id": "3qyt69",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "publishedAt": "2026-12-07T18:28:21.000Z"
-    },
-    {
-      "id": "a5zb6v",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
-      "imageUrl": "https://images.unsplash.com/photo-1531746790095-6c10a4031c5f?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "publishedAt": "2026-12-07T13:10:00.000Z"
-    },
-    {
-      "id": "dcwqe1",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-      "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "publishedAt": "2026-12-07T11:21:08.000Z"
-    },
-    {
-      "id": "3j3mu7",
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-      "imageUrl": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "publishedAt": "2026-12-06T12:00:00.000Z"
-    },
-    {
-      "id": "7ln5en",
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-      "imageUrl": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "publishedAt": "2026-12-05T13:00:00.000Z"
-    },
-    {
-      "id": "xc0vbm",
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "imageUrl": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/master/pass/GettyImages-2244624735.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "publishedAt": "2026-12-04T11:00:00.000Z"
     },
     {
       "id": "r8b939",
@@ -397,15 +406,6 @@
       "source": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
       "publishedAt": "2026-11-16T20:37:47.000Z"
-    },
-    {
-      "id": "4pn7mx",
-      "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
-      "summary": "\"SignDrop\" exploit lets local users gain all-powerful System rights.",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/GettyImages-1237693734-1152x648-1783631068.jpg",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-      "publishedAt": "2026-11-13T16:26:32.000Z"
     }
   ]
 }
