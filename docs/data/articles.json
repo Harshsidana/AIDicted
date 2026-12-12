@@ -1,7 +1,52 @@
 {
-  "fetchedAt": "2026-12-12T06:03:09.051Z",
+  "fetchedAt": "2026-12-12T22:38:33.727Z",
   "count": 45,
   "articles": [
+    {
+      "id": "yunoz2",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "publishedAt": "2026-12-12T19:13:02.000Z"
+    },
+    {
+      "id": "swrpen",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "publishedAt": "2026-12-12T17:24:57.000Z"
+    },
+    {
+      "id": "d9oii5",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "imageUrl": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "publishedAt": "2026-12-12T13:00:00.000Z"
+    },
+    {
+      "id": "i1el7v",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet appears instead to be inspired by the kinds of low-budget, fan-made projects that used to go viral every few months. But these newer AI videos lack the heart and homespun…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&#038;strip=all&#038;crop=0,0,92.466247558594,94.906056078174",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "publishedAt": "2026-12-12T12:00:00.000Z"
+    },
+    {
+      "id": "gzfnsv",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "imageUrl": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "publishedAt": "2026-12-12T10:30:00.000Z"
+    },
     {
       "id": "tsw6lh",
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -129,15 +174,6 @@
       "publishedAt": "2026-12-10T21:59:56.000Z"
     },
     {
-      "id": "q32alj",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "publishedAt": "2026-12-10T21:28:16.000Z"
-    },
-    {
       "id": "f27vzh",
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
@@ -156,15 +192,6 @@
       "publishedAt": "2026-12-10T20:31:32.000Z"
     },
     {
-      "id": "cu8qp9",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new Transcribe models: Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "publishedAt": "2026-12-10T19:29:32.000Z"
-    },
-    {
       "id": "nq7jbj",
       "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
       "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
@@ -172,15 +199,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
       "publishedAt": "2026-12-10T18:38:50.000Z"
-    },
-    {
-      "id": "1weg2l",
-      "title": "Cryptography for normies",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking encryption. And it's even harder to understand what the real experts, cryptographers who have spent years, even decades thinking…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "publishedAt": "2026-12-10T17:37:01.000Z"
     },
     {
       "id": "2xgai8",
@@ -246,15 +264,6 @@
       "publishedAt": "2026-12-09T21:00:00.000Z"
     },
     {
-      "id": "uo5rqd",
-      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
-      "imageUrl": "https://media.wired.com/photos/6b1858f068fd8019a330952e/master/pass/AI-Lab-AI-Dream-of-Better-Internet-Business.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "publishedAt": "2026-12-09T19:45:00.000Z"
-    },
-    {
       "id": "u6ki6o",
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
@@ -289,15 +298,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
       "publishedAt": "2026-12-09T13:10:00.000Z"
-    },
-    {
-      "id": "k73gdi",
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-      "imageUrl": "https://media.wired.com/photos/6b18b5d2e4cdec1f3aeb752f/master/pass/The%20Malware%20Iran%20Used%20to%20Hack%20US%20Water%20Utilities%20Was%20Disruptive,%20Simple,%20and%20Likely%20AI-Coded_v2.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "publishedAt": "2026-12-09T13:00:00.000Z"
     },
     {
       "id": "95woqc",
