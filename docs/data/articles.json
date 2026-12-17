@@ -1,7 +1,43 @@
 {
-  "fetchedAt": "2026-12-17T05:36:49.352Z",
+  "fetchedAt": "2026-12-17T12:47:06.938Z",
   "count": 45,
   "articles": [
+    {
+      "id": "d5vnnl",
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+      "imageUrl": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "publishedAt": "2026-12-17T11:45:00.000Z"
+    },
+    {
+      "id": "zb0swl",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
+      "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "publishedAt": "2026-12-17T11:00:00.000Z"
+    },
+    {
+      "id": "1vgcpi",
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+      "imageUrl": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "publishedAt": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "id": "nuatjx",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "publishedAt": "2026-12-17T09:40:09.000Z"
+    },
     {
       "id": "mipvbg",
       "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
@@ -219,15 +255,6 @@
       "publishedAt": "2026-12-14T17:01:57.000Z"
     },
     {
-      "id": "62o7pj",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…",
-      "imageUrl": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "publishedAt": "2026-12-14T13:10:00.000Z"
-    },
-    {
       "id": "iuf6x7",
       "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
       "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
@@ -253,33 +280,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
       "publishedAt": "2026-12-14T11:00:00.000Z"
-    },
-    {
-      "id": "aiz1cj",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
-      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "publishedAt": "2026-12-14T10:00:00.000Z"
-    },
-    {
-      "id": "bm9ple",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "imageUrl": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "publishedAt": "2026-12-13T11:30:00.000Z"
-    },
-    {
-      "id": "d9oii5",
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "imageUrl": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "publishedAt": "2026-12-12T13:00:00.000Z"
     },
     {
       "id": "61eya9",
