@@ -1,7 +1,34 @@
 {
-  "fetchedAt": "2026-12-16T17:52:24.963Z",
+  "fetchedAt": "2026-12-17T05:36:49.352Z",
   "count": 45,
   "articles": [
+    {
+      "id": "mipvbg",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "imageUrl": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "publishedAt": "2026-12-16T20:45:00.000Z"
+    },
+    {
+      "id": "bp8psz",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "publishedAt": "2026-12-16T18:30:00.000Z"
+    },
+    {
+      "id": "wp84p3",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "publishedAt": "2026-12-16T18:20:59.000Z"
+    },
     {
       "id": "idjydy",
       "title": "OpenAI thinks AI agents need to get simpler",
@@ -86,7 +113,7 @@
     {
       "id": "773a9g",
       "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-      "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+      "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
       "imageUrl": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg",
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
@@ -136,24 +163,6 @@
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
       "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "id": "9kv3p6",
-      "title": "Muse AI now has a Windows app",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That Mac launch arrived a little over a week after it released Muse itself.) This new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "publishedAt": "2026-12-15T18:46:25.000Z"
-    },
-    {
-      "id": "faliye",
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song. The expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "publishedAt": "2026-12-15T18:12:17.000Z"
     },
     {
       "id": "vtjydh",
@@ -271,15 +280,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
       "publishedAt": "2026-12-12T13:00:00.000Z"
-    },
-    {
-      "id": "gzfnsv",
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "imageUrl": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "publishedAt": "2026-12-12T10:30:00.000Z"
     },
     {
       "id": "61eya9",
