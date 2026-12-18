@@ -1,7 +1,25 @@
 {
-  "fetchedAt": "2026-12-18T14:55:00.967Z",
+  "fetchedAt": "2026-12-18T19:37:56.574Z",
   "count": 45,
   "articles": [
+    {
+      "id": "bh4ub2",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "publishedAt": "2026-12-18T17:23:52.000Z"
+    },
+    {
+      "id": "9gxi0x",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "imageUrl": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "publishedAt": "2026-12-18T16:00:00.000Z"
+    },
     {
       "id": "dzlvlm",
       "title": "The Download: Changing Hollywood’s longevity narrative",
@@ -41,7 +59,7 @@
     {
       "id": "3k99aw",
       "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "summary": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+      "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
       "imageUrl": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg",
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
@@ -59,7 +77,7 @@
     {
       "id": "e3pz0p",
       "title": "The shocking methane math of the data center boom",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
       "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80",
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
@@ -208,15 +226,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "publishedAt": "2026-12-17T09:40:09.000Z"
-    },
-    {
-      "id": "mipvbg",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "imageUrl": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "publishedAt": "2026-12-16T20:45:00.000Z"
     },
     {
       "id": "bp8psz",
@@ -397,15 +406,6 @@
       "source": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/",
       "publishedAt": "2026-11-19T11:13:01.000Z"
-    },
-    {
-      "id": "lrm4tc",
-      "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
-      "summary": "Malware cocktail delivers cryptocurrency theft payloads and iOS exploits, among other things.",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/malicious-website-1152x648.jpg",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/",
-      "publishedAt": "2026-11-17T22:32:16.000Z"
     }
   ]
 }
