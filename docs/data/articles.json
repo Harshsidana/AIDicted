@@ -1,7 +1,16 @@
 {
-  "fetchedAt": "2026-12-18T01:40:15.611Z",
+  "fetchedAt": "2026-12-18T07:58:43.536Z",
   "count": 45,
   "articles": [
+    {
+      "id": "o7o6ba",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "publishedAt": "2026-12-18T02:01:55.000Z"
+    },
     {
       "id": "8tf75t",
       "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -208,15 +217,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
       "publishedAt": "2026-12-16T13:30:00.000Z"
-    },
-    {
-      "id": "9h1nj6",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies are racing to build tools they cannot reliably control and that regulation is moving too slowly to address the risks. The attorneys general of New Mexico, Rhode…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "publishedAt": "2026-12-16T13:13:06.000Z"
     },
     {
       "id": "nfndmv",
