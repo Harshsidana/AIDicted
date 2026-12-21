@@ -1,7 +1,16 @@
 {
-  "fetchedAt": "2026-12-21T00:38:39.330Z",
+  "fetchedAt": "2026-12-21T07:03:53.616Z",
   "count": 45,
   "articles": [
+    {
+      "id": "mb7k9d",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "publishedAt": "2026-12-21T02:03:04.000Z"
+    },
     {
       "id": "h27q60",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -199,15 +208,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
       "publishedAt": "2026-12-17T21:19:42.000Z"
-    },
-    {
-      "id": "frki4d",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "publishedAt": "2026-12-17T18:53:08.000Z"
     },
     {
       "id": "pu05ap",
