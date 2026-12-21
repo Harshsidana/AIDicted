@@ -1,7 +1,43 @@
 {
-  "fetchedAt": "2026-12-21T17:06:40.645Z",
+  "fetchedAt": "2026-12-21T23:46:05.384Z",
   "count": 45,
   "articles": [
+    {
+      "id": "hre3jj",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "publishedAt": "2026-12-21T23:05:26.000Z"
+    },
+    {
+      "id": "gjvhpq",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "imageUrl": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "publishedAt": "2026-12-21T21:52:38.000Z"
+    },
+    {
+      "id": "62mfdg",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "publishedAt": "2026-12-21T19:26:41.000Z"
+    },
+    {
+      "id": "jzip2g",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cofounder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
     {
       "id": "m3m5i6",
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
@@ -95,7 +131,7 @@
     {
       "id": "h27q60",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post, OpenAI scientist Dan Roberts said the company had made a \"millennial…",
+      "summary": "OpenAI CEO Sam Altman at the G20 leaders' banquet. | Photo: AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post, OpenAI scientist Dan Roberts said the company had made a…",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -156,15 +192,6 @@
       "publishedAt": "2026-12-19T11:00:00.000Z"
     },
     {
-      "id": "gc7ib8",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "publishedAt": "2026-12-18T23:04:08.000Z"
-    },
-    {
       "id": "393awi",
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
@@ -172,15 +199,6 @@
       "source": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "publishedAt": "2026-12-18T22:55:08.000Z"
-    },
-    {
-      "id": "iuou7m",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg, and that failing to do so could result in legal action against them. That could apply to arrangements…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "publishedAt": "2026-12-18T22:37:33.000Z"
     },
     {
       "id": "bh4ub2",
@@ -217,15 +235,6 @@
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
       "publishedAt": "2026-12-18T12:00:00.000Z"
-    },
-    {
-      "id": "y74thu",
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-      "imageUrl": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "publishedAt": "2026-12-18T11:00:00.000Z"
     },
     {
       "id": "wdnrk4",
@@ -280,15 +289,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "publishedAt": "2026-12-17T09:40:09.000Z"
-    },
-    {
-      "id": "dr47pa",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
-      "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "publishedAt": "2026-12-16T14:10:00.000Z"
     },
     {
       "id": "d170nt",
