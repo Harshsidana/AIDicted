@@ -1,7 +1,25 @@
 {
-  "fetchedAt": "2026-12-22T14:30:25.429Z",
+  "fetchedAt": "2026-12-22T20:30:35.449Z",
   "count": 45,
   "articles": [
+    {
+      "id": "tr73rv",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "publishedAt": "2026-12-22T19:43:10.000Z"
+    },
+    {
+      "id": "2gotsr",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "imageUrl": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "publishedAt": "2026-12-22T18:00:43.000Z"
+    },
     {
       "id": "tiideb",
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -138,21 +156,21 @@
       "publishedAt": "2026-12-21T12:00:00.000Z"
     },
     {
-      "id": "42yzft",
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "imageUrl": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "publishedAt": "2026-12-21T11:00:00.000Z"
-    },
-    {
       "id": "gtukb1",
       "title": "Why People Hate Data Centers This Time Around",
       "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
       "imageUrl": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "publishedAt": "2026-12-21T11:00:00.000Z"
+    },
+    {
+      "id": "42yzft",
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "imageUrl": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
       "publishedAt": "2026-12-21T11:00:00.000Z"
     },
     {
@@ -201,15 +219,6 @@
       "publishedAt": "2026-12-20T10:30:00.000Z"
     },
     {
-      "id": "kzfmcx",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "publishedAt": "2026-12-19T15:00:00.000Z"
-    },
-    {
       "id": "hgdm0a",
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
@@ -244,15 +253,6 @@
       "source": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
       "publishedAt": "2026-12-18T17:23:52.000Z"
-    },
-    {
-      "id": "9gxi0x",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "imageUrl": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "publishedAt": "2026-12-18T16:00:00.000Z"
     },
     {
       "id": "dzlvlm",
