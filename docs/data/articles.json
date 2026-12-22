@@ -1,7 +1,61 @@
 {
-  "fetchedAt": "2026-12-22T06:25:15.844Z",
+  "fetchedAt": "2026-12-22T14:30:25.429Z",
   "count": 45,
   "articles": [
+    {
+      "id": "tiideb",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario. Here's what it said: For…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "publishedAt": "2026-12-22T13:27:18.000Z"
+    },
+    {
+      "id": "tn8tql",
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "publishedAt": "2026-12-22T13:10:00.000Z"
+    },
+    {
+      "id": "hk2ihk",
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+      "imageUrl": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "publishedAt": "2026-12-22T11:00:00.000Z"
+    },
+    {
+      "id": "pb3gle",
+      "title": "Meta Muses can now talk to each other",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks. Some of the use case examples Meta provided for Muse Network include partners and parents coordinating school…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "publishedAt": "2026-12-22T10:41:22.000Z"
+    },
+    {
+      "id": "pwm397",
+      "title": "AI in science: 5 existential questions, answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "publishedAt": "2026-12-22T10:00:00.000Z"
+    },
+    {
+      "id": "8vgwmc",
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
+      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "publishedAt": "2026-12-22T10:00:00.000Z"
+    },
     {
       "id": "hre3jj",
       "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -84,21 +138,21 @@
       "publishedAt": "2026-12-21T12:00:00.000Z"
     },
     {
-      "id": "gtukb1",
-      "title": "Why People Hate Data Centers This Time Around",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "imageUrl": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "publishedAt": "2026-12-21T11:00:00.000Z"
-    },
-    {
       "id": "42yzft",
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
       "imageUrl": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "publishedAt": "2026-12-21T11:00:00.000Z"
+    },
+    {
+      "id": "gtukb1",
+      "title": "Why People Hate Data Centers This Time Around",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "imageUrl": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "publishedAt": "2026-12-21T11:00:00.000Z"
     },
     {
@@ -156,24 +210,6 @@
       "publishedAt": "2026-12-19T15:00:00.000Z"
     },
     {
-      "id": "3ye1vj",
-      "title": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity.…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "publishedAt": "2026-12-19T14:00:00.000Z"
-    },
-    {
-      "id": "u1316b",
-      "title": "Our favorite Installer things of 2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary Gulman's excellent new stand-up special, becoming surprisingly emotional at an XKCD comic, turning my Xteink reader into an MP3 player with Crossfade, listening to ProPublica's…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "publishedAt": "2026-12-19T13:00:00.000Z"
-    },
-    {
       "id": "hgdm0a",
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
@@ -228,15 +264,6 @@
       "publishedAt": "2026-12-18T13:10:00.000Z"
     },
     {
-      "id": "yw14un",
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-      "imageUrl": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/master/pass/Duolingo-Mass-Exodus-Business.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "publishedAt": "2026-12-18T12:00:00.000Z"
-    },
-    {
       "id": "wdnrk4",
       "title": "Why people aren’t always on board with longevity research",
       "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
@@ -262,33 +289,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
       "publishedAt": "2026-12-17T18:30:17.000Z"
-    },
-    {
-      "id": "41utdo",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…",
-      "imageUrl": "https://images.unsplash.com/photo-1531746790095-6c10a4031c5f?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "publishedAt": "2026-12-17T13:10:00.000Z"
-    },
-    {
-      "id": "zb0swl",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
-      "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "publishedAt": "2026-12-17T11:00:00.000Z"
-    },
-    {
-      "id": "nuatjx",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "publishedAt": "2026-12-17T09:40:09.000Z"
     },
     {
       "id": "d170nt",
