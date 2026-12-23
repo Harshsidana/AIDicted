@@ -1,7 +1,16 @@
 {
-  "fetchedAt": "2026-12-22T20:30:35.449Z",
+  "fetchedAt": "2026-12-23T01:11:40.681Z",
   "count": 45,
   "articles": [
+    {
+      "id": "o9ncg2",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "publishedAt": "2026-12-22T22:54:35.000Z"
+    },
     {
       "id": "tr73rv",
       "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -156,21 +165,21 @@
       "publishedAt": "2026-12-21T12:00:00.000Z"
     },
     {
-      "id": "gtukb1",
-      "title": "Why People Hate Data Centers This Time Around",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "imageUrl": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "publishedAt": "2026-12-21T11:00:00.000Z"
-    },
-    {
       "id": "42yzft",
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
       "imageUrl": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "publishedAt": "2026-12-21T11:00:00.000Z"
+    },
+    {
+      "id": "gtukb1",
+      "title": "Why People Hate Data Centers This Time Around",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "imageUrl": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "publishedAt": "2026-12-21T11:00:00.000Z"
     },
     {
@@ -199,15 +208,6 @@
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "publishedAt": "2026-12-21T02:03:04.000Z"
-    },
-    {
-      "id": "h27q60",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI CEO Sam Altman at the G20 leaders' banquet. | Photo: AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post, OpenAI scientist Dan Roberts said the company had made a…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "publishedAt": "2026-12-20T11:59:15.000Z"
     },
     {
       "id": "90j665",
