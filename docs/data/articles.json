@@ -1,7 +1,25 @@
 {
-  "fetchedAt": "2026-12-27T10:00:05.790Z",
+  "fetchedAt": "2026-12-27T16:55:05.255Z",
   "count": 45,
   "articles": [
+    {
+      "id": "do2bas",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "imageUrl": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "publishedAt": "2026-12-27T11:00:00.000Z"
+    },
+    {
+      "id": "adaq8u",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "imageUrl": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "publishedAt": "2026-12-27T10:30:00.000Z"
+    },
     {
       "id": "d5h40s",
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -253,24 +271,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
       "publishedAt": "2026-12-22T10:00:00.000Z"
-    },
-    {
-      "id": "gjvhpq",
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-      "imageUrl": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "publishedAt": "2026-12-21T21:52:38.000Z"
-    },
-    {
-      "id": "630fd",
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-      "imageUrl": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "publishedAt": "2026-12-21T12:00:00.000Z"
     },
     {
       "id": "393awi",
