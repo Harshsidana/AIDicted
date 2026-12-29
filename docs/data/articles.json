@@ -1,7 +1,52 @@
 {
-  "fetchedAt": "2026-12-29T03:33:37.444Z",
+  "fetchedAt": "2026-12-29T12:15:08.352Z",
   "count": 45,
   "articles": [
+    {
+      "id": "4z4p7c",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications,…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publishedAt": "2026-12-29T11:11:29.000Z"
+    },
+    {
+      "id": "s4ruwv",
+      "title": "Get Ready for AI in Your Brain",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "imageUrl": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "publishedAt": "2026-12-29T11:00:00.000Z"
+    },
+    {
+      "id": "owwq8q",
+      "title": "The Worst Hacks of 2026",
+      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "imageUrl": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "id": "f5w4og",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "id": "2kl57t",
+      "title": "Four predictions for cybersecurity in 2027",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
     {
       "id": "s0podr",
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -228,15 +273,6 @@
       "publishedAt": "2026-12-23T17:00:00.000Z"
     },
     {
-      "id": "yfoiwc",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC. METR's assessments took place between late September and early…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "publishedAt": "2026-12-23T16:07:21.000Z"
-    },
-    {
       "id": "bv0ncd",
       "title": "The Download: Science’s existential AI crisis and the right to know",
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
@@ -244,42 +280,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "publishedAt": "2026-12-23T13:10:00.000Z"
-    },
-    {
-      "id": "hxoiyj",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "imageUrl": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "publishedAt": "2026-12-23T10:30:00.000Z"
-    },
-    {
-      "id": "ah8qku",
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
-      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "publishedAt": "2026-12-23T10:00:00.000Z"
-    },
-    {
-      "id": "8z61f0",
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "imageUrl": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "publishedAt": "2026-12-23T07:00:00.000Z"
-    },
-    {
-      "id": "tn8tql",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "publishedAt": "2026-12-22T13:10:00.000Z"
     },
     {
       "id": "393awi",
