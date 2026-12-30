@@ -1,7 +1,79 @@
 {
-  "fetchedAt": "2026-12-30T08:33:12.294Z",
+  "fetchedAt": "2026-12-30T16:55:18.941Z",
   "count": 45,
   "articles": [
+    {
+      "id": "u429be",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "publishedAt": "2026-12-30T14:28:47.000Z"
+    },
+    {
+      "id": "odvp50",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry: Nvidia, an…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "publishedAt": "2026-12-30T13:00:00.000Z"
+    },
+    {
+      "id": "amrbfy",
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web browser,\" only to see it fall into…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
+    {
+      "id": "tg53x4",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year, which recommended online content and compiled information around…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "publishedAt": "2026-12-30T11:00:48.000Z"
+    },
+    {
+      "id": "n59ycj",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "imageUrl": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "publishedAt": "2026-12-30T11:00:00.000Z"
+    },
+    {
+      "id": "d3alxj",
+      "title": "Job titles of the future: Neural implant trainer",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "id": "9rlnru",
+      "title": "Here are the climate highs and lows of 2026",
+      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "id": "7n1e2w",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
     {
       "id": "tkgmh3",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -102,33 +174,6 @@
       "publishedAt": "2026-12-28T13:00:38.000Z"
     },
     {
-      "id": "g8vklg",
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough. This summer, I noticed the…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "publishedAt": "2026-12-28T13:00:00.000Z"
-    },
-    {
-      "id": "lstkx5",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "publishedAt": "2026-12-28T12:30:00.000Z"
-    },
-    {
-      "id": "8pjcnh",
-      "title": "The AI race to where?",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even its own creators believe has a non-negligible chance of wiping out humanity. AI companies, investors, and politicians all need you to…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "publishedAt": "2026-12-28T12:00:00.000Z"
-    },
-    {
       "id": "m1x7w6",
       "title": "Math Drama Is Officially the Sexiest Drama",
       "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
@@ -201,15 +246,6 @@
       "publishedAt": "2026-12-26T10:00:00.000Z"
     },
     {
-      "id": "q4q8a4",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "publishedAt": "2026-12-25T12:00:00.000Z"
-    },
-    {
       "id": "iovsnr",
       "title": "Tiny trackers are unlocking the lives of insects",
       "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
@@ -225,15 +261,6 @@
       "imageUrl": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
       "source": "Wired",
       "sourceUrl": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "publishedAt": "2026-12-24T11:00:00.000Z"
-    },
-    {
-      "id": "jdcz1n",
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "imageUrl": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
       "publishedAt": "2026-12-24T11:00:00.000Z"
     },
     {
@@ -253,33 +280,6 @@
       "source": "MIT Tech Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
       "publishedAt": "2026-12-23T17:00:00.000Z"
-    },
-    {
-      "id": "pl7okh",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
-      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "publishedAt": "2026-12-23T17:00:00.000Z"
-    },
-    {
-      "id": "4rterd",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-      "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "publishedAt": "2026-12-23T17:00:00.000Z"
-    },
-    {
-      "id": "bv0ncd",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
-      "imageUrl": "https://images.unsplash.com/photo-1676299081847-824916de030a?w=800&q=80",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "publishedAt": "2026-12-23T13:10:00.000Z"
     },
     {
       "id": "393awi",
