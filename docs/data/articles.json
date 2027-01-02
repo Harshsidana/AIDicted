@@ -1,7 +1,25 @@
 {
-  "fetchedAt": "2027-01-01T18:02:54.248Z",
+  "fetchedAt": "2027-01-01T23:59:56.464Z",
   "count": 45,
   "articles": [
+    {
+      "id": "4ktg9c",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales. It sells AI pins and credit-card-shaped recording devices, as well as a new set…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "publishedAt": "2027-01-01T21:08:31.000Z"
+    },
+    {
+      "id": "glpqtt",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it collects information about how users interact with a platform. The admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude…",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47.000Z"
+    },
     {
       "id": "iztgas",
       "title": "Meet the new tech laws of 2027",
@@ -145,24 +163,6 @@
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "publishedAt": "2026-12-29T13:57:14.000Z"
-    },
-    {
-      "id": "9ewh2i",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "publishedAt": "2026-12-29T13:00:00.000Z"
-    },
-    {
-      "id": "6dacyu",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving…",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "publishedAt": "2026-12-29T13:00:00.000Z"
     },
     {
       "id": "s4ruwv",
